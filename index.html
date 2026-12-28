@@ -1,0 +1,207 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шарипова Зебуниссо</title>
+    <style>
+        /* Базовые настройки шрифтов и сброс отступов */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* --- Шапка (Header) --- */
+        header {
+            background-color: #2b2d33; /* Темно-серый цвет как на фото */
+            color: #ffffff;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap; /* Позволяет колонкам перестраиваться на мобильных */
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* --- Левая колонка (Sidebar) --- */
+        .sidebar {
+            flex: 1;
+            min-width: 280px;
+            background-color: #3a3d44; /* Чуть светлее шапки */
+            color: #e0e0e0;
+            padding: 30px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffffff;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-item {
+            margin-bottom: 25px;
+        }
+
+        .contact-label {
+            display: block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #aaa;
+            margin-bottom: 5px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 5px;
+        }
+
+        .contact-value {
+            font-weight: 600;
+            color: #fff;
+        }
+
+        /* --- Правая колонка (Content) --- */
+        .main-content {
+            flex: 2;
+            min-width: 300px;
+            padding: 40px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #2b2d33;
+        }
+
+        .section-title {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #2b2d33;
+            border-bottom: 2px solid #2b2d33;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .about-text {
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /* Стили для списка навыков */
+        ul.skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul.skills-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        /* Имитация чекбокса через CSS */
+        ul.skills-list li::before {
+            content: '\2713'; /* Символ галочки */
+            position: absolute;
+            left: 0;
+            color: #2b2d33;
+            font-weight: bold;
+        }
+
+        /* Декоративные линии между секциями (опционально) */
+        .divider {
+            height: 1px;
+            background-color: #ddd;
+            margin: 20px 0;
+        }
+
+        /* --- Адаптивность для мобильных --- */
+        @media (max-width: 768px) {
+            .sidebar {
+                min-width: 100%;
+                text-align: center;
+            }
+            .main-content {
+                min-width: 100%;
+                padding: 20px;
+            }
+            .profile-img {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div style="font-size: 0.9rem; color: #888;">Z // Sh</div>
+        <h1>Зебуниссо Шарипова</h1>
+    </header>
+
+    <div class="container">
+        <!-- Левая колонка: Фото и Контакты -->
+        <aside class="sidebar">
+            <!-- Замените src на путь к вашему фото -->
+            <img src="photo.jpg" alt="photo" class="profile-img">
+            
+            <div class="contact-item">
+                <span class="contact-label">Город / Адрес</span>
+                <span class="contact-value">Санкт-Петербург,<br>ул. Муринская дорога 11к4</span>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-label">Телефон</span>
+                <span class="contact-value">+7 (999) 988-16-53</span>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-label">Электронная почта</span>
+                <span class="contact-value">sharipova@gmail.com</span>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-label">GitHub / Профиль</span>
+                <span class="contact-value">github.com/ZEBUNISSO325</span>
+            </div>
+        </aside>
+
+        <!-- Правая колонка: О себе и Навыки -->
+        <main class="main-content">
+            <div class="section-title">О себе</div>
+            <p class="about-text">
+                Студентка группы И12-25-9б. Изучаю основы администрирования операционных систем.
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="section-title">Ключевые навыки</div>
+            <ul class="skills-list">
+                <li>Командная строка Linux / Git Bash</li>
+                <li>Работа с файловой структурой и bash-скриптами</li>
+                <li>Блочная модель CSS (Box Model) и разметка HTML5</li>
+                <li>Редактор VS Code, расширения Prettier и Live Server</li>
+            </ul>
+        </main>
+    </div>
+
+</body>
+</html>
+
